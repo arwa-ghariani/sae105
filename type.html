@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="include/css/style.css" />
+    <link
+      href="https://fonts.cdnfonts.com/css/pokemon-solid"
+      rel="stylesheet"
+    />
+    <title>Type</title>
+  </head>
+  <body>
+    <!--Navbar-->
+    <header>
+      <nav>
+        <ul class="navbar">
+          <li><a class="nav" href="accueil.html">Accueil</a></li>
+          <li><img class="logo" src="img/LogoPokémon.png" alt="" /></li>
+          <li><a class="nav nav-links" href="#" id="btn-type">Type</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--barre à afficher-->
+    <section class="types hidden">
+      <ul id="liste-types" class="types-grid"></ul>
+    </section>
+    <div class="blocdescrption-type">
+      <h1 class="type-titre"></h1>
+      <p class="type-description"></p>
+    </div>
+
+    <ul id="liste-pokemon"></ul>
+
+    <!--footer-->
+    <footer>
+      <div class="form">
+        <form action="">
+          <h2>Contactez-nous</h2>
+          <div class="ligneform">
+            <div class="divlabel">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" />
+            </div>
+            <div class="divlabel">
+              <label for="prenom">Prénom</label>
+              <input type="text" id="prenom" name="prenom" />
+            </div>
+          </div>
+          <!--ligne date de naissance et pays-->
+          <div class="ligneform">
+            <div class="divlabel">
+              <label for="date">Date de naissance</label>
+              <input type="date" id="date" name="date" />
+            </div>
+            <div class="divlabel">
+              <label for="pays">Pays</label>
+              <select id="pays" name="pays">
+                <option value="France">France</option>
+                <option value="Belgique">Belgique</option>
+                <option value="Canada">Canada</option>
+                <option value="Autres">Autres</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- email -->
+          <div class="divlabel">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" />
+          </div>
+
+          <!-- message -->
+          <div class="divlabel">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+
+          <input class="btn" type="submit" value="Envoyer" />
+        </form>
+      </div>
+
+      <div>
+        <ul class="résaux">
+          <li>
+            <a href="https://www.facebook.com/IUTArles/?locale=fr_FR"
+              ><img class="rs" src="/img/facebook (1).png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/mmi_arles/"
+              ><img class="rs" src="/img/instagram.png" alt=""
+            /></a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@iutaixmars"
+              ><img class="rs" src="/img/tic-tac.png" alt=""
+            /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="coyright">
+        <p>© 2026 – Projet universitaire Pokémon – IUT Arles MMI 1</p>
+      </div>
+    </footer>
+    <script src="include/js/data.js" defer></script>
+    <script src="include/js/type.js" defer></script>
+  </body>
+</html>
